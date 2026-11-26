@@ -5,12 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Life explorations · Edosa Leta</title>
 <meta name="robots" content="noindex" />
+<meta name="description" content="Design explorations for the Life page of Edosa Leta's portfolio." />
+<link rel="canonical" href="https://edosaleta.com/life-explorations" />
 <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,400&family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <script>try{var d=document.documentElement,t=localStorage.getItem("theme");d.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
-<link rel="stylesheet" href="./site.css?v=66" />
+<link rel="stylesheet" href="./site.css?v=68" />
 <style>
 :root{--serif:'Fraunces',Georgia,serif;--clay:#2A1A13;--coffee:#4A2618;--crema:#B9824F;--wood:#8A5A36;--wood-d:#6B4227;--paper-c:#FBF7EE}
 .ex-head{padding-top:calc(var(--s8) + var(--s5));padding-bottom:var(--s6)}
@@ -385,6 +387,6 @@ function card(c,idx){
 const deck=document.getElementById('deck'),hang=document.getElementById('hang');
 CARDS.forEach((c,i)=>{deck.appendChild(card(c,i));const s=document.createElement('div');s.className='slot';s.innerHTML='<span class="peg" aria-hidden="true"></span>';s.appendChild(card(c,i+10));hang.appendChild(s)});
 </script>
-<script src="./theme.js"></script>
+<script src="./theme.js?v=68"></script>
 </body>
 </html>
