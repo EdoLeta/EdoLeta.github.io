@@ -8,20 +8,17 @@
 <meta name="description" content="Design explorations for the Life page of Edosa Leta's portfolio." />
 <link rel="canonical" href="https://edosaleta.com/life-explorations" />
 <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,400&family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <script>try{var d=document.documentElement,t=localStorage.getItem("theme");d.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
-<link rel="stylesheet" href="./site.css?v=68" />
+<link rel="stylesheet" href="./site.css?v=78" />
 <style>
-:root{--serif:'Fraunces',Georgia,serif;--clay:#2A1A13;--coffee:#4A2618;--crema:#B9824F;--wood:#8A5A36;--wood-d:#6B4227;--paper-c:#FBF7EE}
+:root{--clay:#2A1A13;--coffee:#4A2618;--crema:#B9824F;--wood:#8A5A36;--wood-d:#6B4227;--paper-c:#FBF7EE}
 .ex-head{padding-top:calc(var(--s8) + var(--s5));padding-bottom:var(--s6)}
 .ex-k{font:500 11px/16px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
-.ex-head h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,6vw,72px);line-height:1.02;letter-spacing:-.03em;margin-top:var(--s3)}
+.ex-head h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6vw,72px);line-height:1.02;letter-spacing:-.03em;margin-top:var(--s3)}
 .ex-head p{font-size:var(--fs-title);line-height:var(--lh-prose);color:var(--body);max-width:36em;margin-top:var(--s4)}
 .ex{padding:var(--s7) 0;border-top:1px solid var(--line-2)}
 .ex-top{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s4);flex-wrap:wrap;margin-bottom:var(--s5)}
-.ex-top h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3.4vw,40px);letter-spacing:-.02em}
+.ex-top h2{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.4vw,40px);letter-spacing:-.02em}
 .ex-top h2 span{font:500 12px/16px var(--mono);letter-spacing:.1em;color:var(--faint);margin-right:var(--s3);vertical-align:middle}
 .ex-top p{font-size:var(--fs-body);line-height:var(--lh-body);color:var(--soft);max-width:30em}
 .ex-note{font-size:var(--fs-small);line-height:var(--lh-small);color:var(--faint);margin-top:var(--s4)}
@@ -363,8 +360,8 @@ function card(c,idx){
       <div class="lay" data-d="2"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.sky[0]}"/><stop offset="1" stop-color="${c.sky[1]}"/></linearGradient></defs><rect width="300" height="200" fill="url(#${g})"/><circle cx="${c.k==='ca'?150:220}" cy="${c.sunY}" r="${c.k==='ca'?34:20}" fill="${c.sun}" opacity=".95"/></svg></div>
       ${c.layers.map((l,i)=>`<div class="lay" data-d="${4+i*5}"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice">${l}</svg></div>`).join('')}
       <div class="lay" data-d="22"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice">
-        <text x="22" y="40" font-family="Fraunces,serif" font-style="italic" font-size="17" fill="#3A2318" stroke="rgba(255,255,255,.8)" stroke-width="3" paint-order="stroke">Greetings from</text>
-        <text x="20" y="84" font-family="Fraunces,serif" font-weight="800" font-size="46" letter-spacing="-1" textLength="${Math.min(260,big.length*30)}" lengthAdjust="spacingAndGlyphs" fill="#fff" stroke="rgba(60,30,10,.45)" stroke-width="3" paint-order="stroke">${big}</text></svg></div>
+        <text x="22" y="40" font-family="Instrument Serif,serif" font-style="italic" font-size="17" fill="#3A2318" stroke="rgba(255,255,255,.8)" stroke-width="3" paint-order="stroke">Greetings from</text>
+        <text x="20" y="84" font-family="Instrument Serif,serif" font-size="46" letter-spacing="-1" textLength="${Math.min(260,big.length*30)}" lengthAdjust="spacingAndGlyphs" fill="#fff" stroke="rgba(60,30,10,.45)" stroke-width="3" paint-order="stroke">${big}</text></svg></div>
       <div class="gloss"></div>
     </div></div>
     <div class="pc-b">
@@ -387,6 +384,6 @@ function card(c,idx){
 const deck=document.getElementById('deck'),hang=document.getElementById('hang');
 CARDS.forEach((c,i)=>{deck.appendChild(card(c,i));const s=document.createElement('div');s.className='slot';s.innerHTML='<span class="peg" aria-hidden="true"></span>';s.appendChild(card(c,i+10));hang.appendChild(s)});
 </script>
-<script src="./theme.js?v=68"></script>
+<script src="./theme.js?v=70"></script>
 </body>
 </html>

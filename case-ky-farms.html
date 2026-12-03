@@ -7,11 +7,8 @@
 <meta name="description" content="KY Farms: a bilingual, offline-first field journal for a family farm in Ethiopia, plus a public storefront, designed and built end to end." />
 <link rel="canonical" href="https://edosaleta.com/case-ky-farms" />
 <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <script>try{var d=document.documentElement,t=localStorage.getItem("theme");d.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");var b=new URLSearchParams(location.search).get("bg");if(b)sessionStorage.setItem("bg",b);b=b||sessionStorage.getItem("bg");if(b)d.dataset.bg=b}catch(e){}</script>
-<link rel="stylesheet" href="./site.css?v=68" />
+<link rel="stylesheet" href="./site.css?v=78" />
 </head>
 <body>
 
@@ -31,16 +28,21 @@
 <main>
   <section class="cs-head shell">
     <a class="back-link" href="./playground">&larr; Playground</a>
+    <div class="cs-top">
+      <div class="cs-top-t">
     <span class="badge live">Live</span>
     <h1>KY Farms</h1>
     <p class="cs-summary">A family farm’s two digital tools, built end to end: a bilingual, offline-first field journal the family runs the farm with, and a public storefront for customers.</p>
-
-    <figure class="cs-hero cs-hero-motion"><iframe src="./assets/ky-farms/motion/index.html?v=1" title="KY Farms motion film: Where good things grow" loading="lazy" tabindex="-1" scrolling="no"></iframe></figure>
+      </div>
+      <figure class="cs-thumb"><img src="./assets/thumbs/ky-farms.webp" width="1200" height="720" alt="The KY Farms field journal app" /></figure>
+    </div>
     <div class="ov" style="--n:2">
       <div><h4>Roles &amp; responsibilities</h4><p><b>Product design:</b> the mobile app and the website</p><p><b>Engineering:</b> built end to end, solo</p></div>
       <div><h4>Users</h4><p>Four family members</p><p>Customers</p></div>
       <div><h4>Built with</h4><p>Next.js and TypeScript</p><p>Supabase</p><p>next-intl</p></div>
     </div>
+
+    <figure class="cs-hero cs-hero-motion"><iframe src="./assets/ky-farms/motion/index.html?v=1" title="KY Farms motion film: Where good things grow" loading="lazy" tabindex="-1" scrolling="no"></iframe></figure>
   </section>
 
   <section class="cs-body shell">
@@ -58,7 +60,7 @@
     <div class="cs-section">
       <h2>The mobile app</h2>
       <p>A mobile-first web app, installable on a phone, designed to feel like a warm field notebook rather than a sterile dashboard: cream and clay backgrounds, olive greens, large tap targets, bottom navigation, and sheets that slide up from the bottom.</p>
-      <figure class="pic"><img src="./assets/ky-farms/app-screens.webp" alt="Three phone screens from the app: the Today overview, the livestock tape measurement, and the voice and text log" loading="lazy" /><figcaption>Today, tape measurement, and the voice log. Redrawn from the design, with sample data.</figcaption></figure>
+      <figure class="pic"><img src="./assets/ky-farms/app-screens.webp" alt="Three phone screens from the app: the Today overview, the livestock tape measurement, and the voice and text log" loading="lazy" /><figcaption>Today, tape measurement, and the voice log.</figcaption></figure>
       <div class="sol-grid">
         <div class="sol"><span class="n">01</span><h3>Three modules, one farm</h3><p><b>Seedlings</b> from sowing to sale-ready, with status, quantity, location and photos. <b>Hives and honey</b> with inspections and harvests by batch. <b>Livestock</b> by weight gain, health and purchase cost.</p></div>
         <div class="sol"><span class="n">02</span><h3>Tape measurement</h3><p>Estimates an animal’s live weight from heart girth and body length, with a history and photo timeline, so a scale is not required. Scale weigh-ins are logged too, with gain and loss between each.</p></div>
@@ -78,7 +80,7 @@
       </ul>
       <div class="pics two">
         <figure class="pic"><img src="./assets/ky-farms/store-home.webp" alt="The storefront home page: Fresh from the farm, with three category cards" loading="lazy" /><figcaption>Home, with the three categories.</figcaption></figure>
-        <figure class="pic"><img src="./assets/ky-farms/store-product.webp" alt="A product page showing availability, details and a WhatsApp button" loading="lazy" /><figcaption>A product page. Redrawn from the design, with sample content.</figcaption></figure>
+        <figure class="pic"><img src="./assets/ky-farms/store-product.webp" alt="A product page showing availability, details and a WhatsApp button" loading="lazy" /><figcaption>A product page.</figcaption></figure>
       </div>
       <p>Visit <a class="cs-link" href="https://www.kyfarmsethiopia.com/store" target="_blank" rel="noopener">kyfarmsethiopia.com</a>.</p>
     </div>
@@ -115,6 +117,6 @@
   </div>
 </footer>
 <script src="./case.js?v=2"></script>
-<script src="./theme.js?v=68"></script>
+<script src="./theme.js?v=70"></script>
 </body>
 </html>

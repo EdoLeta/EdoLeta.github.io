@@ -42,11 +42,8 @@
 }
 </script>
 <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <script>try{var d=document.documentElement,t=localStorage.getItem("theme");d.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");var b=new URLSearchParams(location.search).get("bg");if(b)sessionStorage.setItem("bg",b);b=b||sessionStorage.getItem("bg");if(b)d.dataset.bg=b}catch(e){}</script>
-<link rel="stylesheet" href="./site.css?v=68" />
+<link rel="stylesheet" href="./site.css?v=78" />
 <style>
 /* ---- hero: one line, said plainly; it streams in like an agent answering ---- */
 .hero{position:relative;isolation:isolate;overflow-x:clip;min-height:calc(100svh - 57px);display:flex;align-items:center;padding-top:var(--s7);padding-bottom:calc(var(--s8) + var(--s5))}
@@ -103,7 +100,8 @@
 .door:hover .door-bg{opacity:.7;transform:scale(1.02)}
 .door-in{min-height:clamp(260px,38vw,400px);padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;justify-content:flex-end;gap:var(--s3);background:linear-gradient(180deg,rgba(15,18,21,.15),rgba(15,18,21,.72))}
 .door-k{font:500 11px/16px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#E5A98F}
-.door h2{font-size:clamp(34px,4.6vw,56px);line-height:1.02;font-weight:600;letter-spacing:-.035em;color:#fff}
+.door h2{font:400 clamp(40px,5vw,64px)/1 var(--serif);letter-spacing:-.015em;color:#fff}
+@media(max-width:700px){.door-bg{opacity:.12}.door:hover .door-bg{opacity:.18}.door-in{background:linear-gradient(180deg,rgba(15,18,21,.35),rgba(15,18,21,.85))}}
 .door p{font-size:var(--fs-prose);line-height:var(--lh-prose);color:rgba(255,255,255,.82);max-width:32em}
 .door-go{display:inline-flex;align-items:center;gap:var(--s2);margin-top:var(--s2);font-size:var(--fs-ui);font-weight:600;color:#fff}
 .door-go span{transition:transform var(--dur-2) var(--ease)}
@@ -179,22 +177,22 @@
     <a class="row" href="./case-agentic-applications">
       <span class="n">01</span>
       <div>
-        <h3>Fusion Claw: giving AI agents one design language</h3>
-        <p>The Outcome framework that makes every agent result clear, consistent and on brand, whichever agent produced it.</p>
-        <p class="own">I owned: intent taxonomy, component rules written as skills, design-to-runtime mapping.</p>
+        <h3>Fusion Claw: how AI agents present their results</h3>
+        <p>The display skills that pick a component for each agent answer, and the governance that checks it before anyone sees it.</p>
+        <p class="own">I owned: the display skill, component content and governance rules.</p>
         <div class="meta"><span class="status"><i class="live"></i>Shipped</span><span class="k">Oracle · Agentic AI</span></div>
       </div>
-      <div class="pv"><img src="./assets/fusion-claw-v2-thumb-672.webp" srcset="./assets/fusion-claw-v2-thumb-672.webp 672w, ./assets/fusion-claw-v2-thumb-1152.webp 1152w" sizes="300px" width="672" height="420" alt="" /></div>
+      <div class="pv"><img src="./assets/thumbs/fusion-claw.webp" width="1200" height="720" alt="" /></div>
     </a>
     <a class="row" href="./case-response-quality">
       <span class="n">02</span>
       <div>
         <h3>Defining what a good AI response looks like</h3>
-        <p>The standard for AI answers at Oracle, shipped as prompt blocks teams can enforce, not just read.</p>
-        <p class="own">I owned: the guideline itself and the reusable prompt blocks teams paste in.</p>
+        <p>The standard for AI answers at Oracle, shipped as prompt blocks teams add to their agents.</p>
+        <p class="own">I owned: the guideline and its prompt blocks.</p>
         <div class="meta"><span class="status"><i class="public"></i>Public</span><span class="k">Oracle · Conversation design</span></div>
       </div>
-      <div class="pv"><img src="./assets/guideline-thumb-672.webp" width="672" height="420" alt="" loading="lazy" /></div>
+      <div class="pv"><img src="./assets/thumbs/response.webp" width="1200" height="720" alt="" loading="lazy" /></div>
     </a>
   </section>
 
@@ -205,10 +203,10 @@
       <div>
         <h3>KY Farms: a family farm, built into a product</h3>
         <p>A bilingual field journal and storefront for a farm in Ethiopia, designed and built solo.</p>
-        <p class="own">I owned: everything, from product design to building it solo.</p>
+        <p class="own">I owned: research, product design and the build.</p>
         <div class="meta"><span class="status"><i class="live"></i>Live</span><span class="k">Independent · 0→1</span></div>
       </div>
-      <div class="pv"><img src="./assets/ky-farms/app-screens.webp" width="1729" height="1186" alt="" loading="lazy" /></div>
+      <div class="pv"><img src="./assets/thumbs/ky-farms.webp" width="1200" height="720" alt="" loading="lazy" /></div>
     </a>
   </section>
 </main>
@@ -237,6 +235,6 @@
   addEventListener('scroll', on, { passive: true }); on();
 })();
 </script>
-<script src="./theme.js?v=68"></script>
+<script src="./theme.js?v=70"></script>
 </body>
 </html>

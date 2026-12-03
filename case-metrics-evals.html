@@ -7,11 +7,8 @@
 <meta name="description" content="How Oracle measures the quality of single-turn and multi-turn AI conversations, and how teams write test cases and run evaluations against those metrics." />
 <link rel="canonical" href="https://edosaleta.com/case-metrics-evals" />
 <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <script>try{var d=document.documentElement,t=localStorage.getItem("theme");d.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");var b=new URLSearchParams(location.search).get("bg");if(b)sessionStorage.setItem("bg",b);b=b||sessionStorage.getItem("bg");if(b)d.dataset.bg=b}catch(e){}</script>
-<link rel="stylesheet" href="./site.css?v=68" />
+<link rel="stylesheet" href="./site.css?v=78" />
 </head>
 <body>
 
@@ -31,11 +28,14 @@
 <main>
   <section class="cs-head shell">
     <a class="back-link" href="./work">&larr; Work</a>
+    <div class="cs-top">
+      <div class="cs-top-t">
     <span class="badge">Published internally</span>
     <h1>Metrics and evaluations for conversational quality</h1>
     <p class="cs-summary">I partnered with internal quality and engineering teams to define how Oracle measures single-turn and multi-turn AI conversations, on readability, completeness and word count, and how teams write test cases and run evaluations.</p>
-
-    <figure class="cs-hero"><img src="./assets/metrics-hero.svg?v=3" alt="A metric card showing a definition, a five-step scale, and anchor examples" /></figure>
+      </div>
+      <figure class="cs-thumb"><img src="./assets/thumbs/metrics.webp" width="1200" height="720" alt="A conversation timeline where a later reply misses an earlier turn" /></figure>
+    </div>
     <div class="ov" style="--n:3">
       <div><h4>Roles &amp; responsibilities</h4><p><b>Conversation design:</b> metric definitions and anchor examples</p><p><b>Evaluation:</b> test-case guidance</p></div>
       <div><h4>Collaboration</h4><p>Quality team</p><p>Engineering</p></div>
@@ -103,7 +103,6 @@
             </div>
           </div>
         </div>
-        <figcaption>Illustration with a made-up HR conversation.</figcaption>
       </figure>
       <div class="sol-grid">
         <div class="sol"><div class="sol-ill"><svg viewBox="0 0 120 64" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="10" width="66" height="32" rx="9"/><path d="M28 42v11l12-11"/><path d="M26 22h30M26 30h20"/><circle class="ink" cx="98" cy="26" r="10"/><path class="ink" d="M93 26l4 4 7-8"/></svg></div><span class="n">01</span><h3>Single-turn scoring</h3><p>Each response is scored on its own, with a definition, a scale and anchor examples.</p><div class="chips"><span class="chip">Readability</span><span class="chip">Completeness</span><span class="chip">Word count</span></div></div>
@@ -114,7 +113,7 @@
     </div>
     <div class="cs-learned">
       <h2>What I learned</h2>
-      <p>Defining a metric is a conversation design problem. The hard part is not the scale, it is writing anchor examples so two reasonable people score the same transcript the same way.</p>
+      <p>Defining a metric is a conversation design problem. The hard part is writing anchor examples so two reasonable people score the same transcript the same way.</p>
     </div>
 
     <div class="cs-next">
@@ -161,6 +160,6 @@
   btns.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.set); }); });
 })();
 </script>
-<script src="./theme.js?v=68"></script>
+<script src="./theme.js?v=70"></script>
 </body>
 </html>

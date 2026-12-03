@@ -7,22 +7,19 @@
 <meta name="description" content="Beyond the work: family, my wife, and the things Edosa does for fun." />
 <link rel="canonical" href="https://edosaleta.com/about" />
 <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <script>try{var d=document.documentElement,t=localStorage.getItem("theme");d.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");var b=new URLSearchParams(location.search).get("bg");if(b)sessionStorage.setItem("bg",b);b=b||sessionStorage.getItem("bg");if(b)d.dataset.bg=b}catch(e){}</script>
-<link rel="stylesheet" href="./site.css?v=68" />
+<link rel="stylesheet" href="./site.css?v=78" />
 <style>
 
 /* About is the off-duty page: a serif voice, and the orange secondary color in motion */
-:root{--tape:rgba(240,138,60,.38);--serif:'Fraunces',Georgia,'Times New Roman',serif;--orange-ink:#A3461A}
+:root{--tape:rgba(240,138,60,.38);--orange-ink:#A3461A}
 
 /* hero */
 .ab-hero{position:relative;padding-top:calc(var(--s8) + var(--s6));padding-bottom:var(--s7)}
 .ab-eyebrow{display:inline-flex;align-items:center;gap:var(--s2);font-size:var(--fs-label);line-height:var(--lh-label);font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink);margin-bottom:var(--s4)}
 .ab-eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange);animation:pulse 2.2s ease-in-out infinite}
 @keyframes pulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(240,138,60,.5)}50%{transform:scale(1.15);box-shadow:0 0 0 8px rgba(240,138,60,0)}}
-.ab-hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(44px,7vw,88px);line-height:1.02;letter-spacing:-.03em;max-width:9.5em;position:relative;z-index:1}
+.ab-hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,88px);line-height:1.02;letter-spacing:-.03em;max-width:9.5em;position:relative;z-index:1}
 .ab-hero h1 em{font-style:italic;position:relative;white-space:nowrap}
 .ab-hero h1 em::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.04em;height:.2em;z-index:-1;background:var(--orange);opacity:.85;border-radius:3px;transform-origin:left;transform:scaleX(0) rotate(-1deg);animation:swipe .9s var(--ease) .8s forwards}
 @keyframes swipe{to{transform:scaleX(1) rotate(-1deg)}}
@@ -314,6 +311,6 @@ document.querySelectorAll('.snap video').forEach(v => {
 })();
 </script>
 <script src="./coffee.js?v=6"></script>
-<script src="./theme.js?v=68"></script>
+<script src="./theme.js?v=70"></script>
 </body>
 </html>

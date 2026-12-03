@@ -4,61 +4,68 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Resume · Edosa Leta</title>
-<meta name="description" content="Resume of Edosa Leta, senior UX designer specializing in conversational AI and generative UI for enterprise products." />
+<meta name="description" content="Resume of Edosa Leta, senior UX designer at Oracle working on design systems and AI behavior." />
 <link rel="canonical" href="https://edosaleta.com/resume" />
 <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <script>try{var d=document.documentElement,t=localStorage.getItem("theme");d.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");var b=new URLSearchParams(location.search).get("bg");if(b)sessionStorage.setItem("bg",b);b=b||sessionStorage.getItem("bg");if(b)d.dataset.bg=b}catch(e){}</script>
-<link rel="stylesheet" href="./site.css?v=68" />
+<link rel="stylesheet" href="./site.css?v=78" />
 <style>
-/* dusk page: the resume sits on one sheet of paper (sky and desk color live in site.css) */
-.rs-paper{max-width:calc(var(--shell) + 2 * var(--s5));margin:var(--s7) auto var(--s8);background:var(--paper);border:1px solid var(--card-line);border-radius:6px;
-  box-shadow:0 1px 2px rgba(20,24,20,.05),0 24px 60px -28px rgba(20,24,20,.28)}
-:root[data-theme="dark"] .rs-paper{background:#171A17;box-shadow:0 24px 60px -28px rgba(0,0,0,.7)}
-.rs-paper .rs-head{padding-top:var(--s7)}
-.rs-paper .rs-body{padding-bottom:var(--s7)}
-@media(max-width:1180px){.rs-paper{margin-left:var(--s4);margin-right:var(--s4)}}
-@media(max-width:520px){.rs-paper{margin:var(--s4) var(--s3) var(--s6);border-radius:4px}}
-@media print{.rs-paper{margin:0;border:0;box-shadow:none;max-width:none}}
-
-.rs-head{padding-top:calc(var(--s8) + var(--s6));padding-bottom:var(--s6)}
-.rs-top{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s6);flex-wrap:wrap}
-.rs-head h1{font-size:clamp(34px,5vw,56px)}
-.rs-meta{font-size:var(--fs-body);line-height:var(--lh-body);color:var(--soft);margin-top:var(--s3)}
+/* Resume: one raised sheet over a second sheet, a serif name, and sections that rise in as you scroll */
+.rs-wrap{position:relative;max-width:calc(var(--shell) + 2 * var(--s5));margin:var(--s7) auto var(--s8);padding:0 var(--s4)}
+.rs-wrap::before{content:'';position:absolute;inset:14px calc(var(--s4) + 14px) -14px;border-radius:10px;background:var(--paper);border:1px solid var(--card-line);opacity:.6;transform:rotate(-.6deg);z-index:-1}
+.rs-paper{position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--card-line);border-radius:10px;
+  box-shadow:0 1px 2px rgba(40,30,20,.05),0 30px 70px -34px rgba(60,40,20,.34)}
+.rs-paper::before{content:'';position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--accent),#F0A35E 60%,#A6CCEC)}
+:root[data-theme="dark"] .rs-paper{box-shadow:0 30px 70px -34px rgba(0,0,0,.8)}
+.rs-head{padding:clamp(40px,6vw,72px) clamp(24px,5vw,64px) var(--s6);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s6);align-items:end}
+.rs-head h1{font:400 clamp(48px,7vw,88px)/.95 var(--serif);letter-spacing:-.02em;color:var(--ink)}
+.rs-role{margin-top:var(--s3);font-size:clamp(17px,1.6vw,20px);line-height:1.4;color:var(--accent)}
+.rs-meta{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);margin-top:var(--s4);font-size:var(--fs-small);color:var(--soft)}
 .rs-meta a{color:var(--ink);border-bottom:1px solid var(--line-2);transition:color var(--dur-1),border-color var(--dur-1)}
 .rs-meta a:hover{color:var(--accent);border-color:var(--accent)}
-.btn{display:inline-flex;align-items:center;gap:var(--s2);padding:var(--s3) var(--s5);border-radius:var(--r-pill);background:var(--ink);color:var(--on-ink);font-size:var(--fs-ui);line-height:var(--lh-ui);font-weight:500;transition:background var(--dur-1),transform var(--dur-2) var(--ease)}
+.btn{display:inline-flex;align-items:center;gap:var(--s2);padding:var(--s3) var(--s5);border-radius:var(--r-pill);background:var(--ink);color:var(--on-ink);font-size:var(--fs-ui);line-height:var(--lh-ui);font-weight:500;white-space:nowrap;transition:background var(--dur-1),transform var(--dur-2) var(--ease)}
 .btn:hover{background:var(--accent);transform:translateY(-2px)}
 .btn svg{width:16px;height:16px}
-.rs-body{padding-bottom:calc(var(--s8) + var(--s6))}
-.rs-sec{display:grid;grid-template-columns:180px minmax(0,1fr);gap:var(--s6);padding:var(--s6) 0;border-top:1px solid var(--card-line)}
-.rs-sec > h2{font-size:var(--fs-label);line-height:var(--lh-label);font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);padding-top:var(--s1)}
-.rs-sum{font-size:var(--fs-title);line-height:var(--lh-prose);color:var(--ink);max-width:40em}
+.rs-body{padding:0 clamp(24px,5vw,64px) clamp(40px,5vw,64px)}
+.rs-sec{display:grid;grid-template-columns:160px minmax(0,1fr);gap:var(--s6);padding:var(--s6) 0;border-top:1px solid var(--card-line)}
+.rs-sec > h2{font:600 var(--fs-label)/var(--lh-label) var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);padding-top:var(--s1)}
+.rs-sum{font:400 clamp(22px,2.2vw,28px)/1.3 var(--serif);color:var(--ink);max-width:34em}
+.job{position:relative;padding-left:var(--s5);border-left:1px solid var(--card-line)}
+.job::before{content:'';position:absolute;left:-5px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--paper);border:2px solid var(--accent)}
 .job + .job{margin-top:var(--s6)}
-.job-h{display:flex;justify-content:space-between;gap:var(--s4);align-items:flex-start;flex-wrap:wrap}
+.job-h{display:flex;justify-content:space-between;gap:var(--s2) var(--s4);align-items:baseline;flex-wrap:wrap}
 .job-h h3{font-size:var(--fs-title);line-height:var(--lh-title);font-weight:600;letter-spacing:-.015em}
-.job-h span{font-size:var(--fs-small);line-height:var(--lh-small);color:var(--soft)}
-.job-h time{font-size:var(--fs-small);line-height:var(--lh-small);color:var(--faint);white-space:nowrap}
-.job ul{list-style:none;margin-top:var(--s3)}
-.job li{position:relative;padding-left:var(--s5);font-size:var(--fs-body);line-height:var(--lh-body);color:var(--body);margin-bottom:var(--s2);max-width:46em}
-.job li::before{content:'';position:absolute;left:var(--s1);top:10px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.job-h h3 span{font-weight:400;color:var(--soft)}
+.job-h time{font-size:var(--fs-small);color:var(--faint);white-space:nowrap}
+.job-r{margin-top:2px;font-size:var(--fs-small);color:var(--soft)}
+.job ul{list-style:none;margin-top:var(--s4);display:grid;gap:var(--s3)}
+.job li{position:relative;padding-left:var(--s4);font-size:var(--fs-body);line-height:1.6;color:var(--body);max-width:46em}
+.job li::before{content:'';position:absolute;left:0;top:.72em;width:6px;height:1px;background:var(--accent)}
+.job li b{color:var(--ink);font-weight:600}
 .school + .school{margin-top:var(--s5)}
 .school h3{font-size:var(--fs-title);line-height:var(--lh-title);font-weight:600;letter-spacing:-.015em}
-.school p{font-size:var(--fs-small);line-height:var(--lh-small);color:var(--soft);margin-top:var(--s1);max-width:46em}
-.skills{display:flex;flex-wrap:wrap;gap:var(--s2)}
-.skills span{font-size:var(--fs-ui);line-height:var(--lh-ui);padding:var(--s1) var(--s3);border:1px solid var(--card-line);border-radius:var(--r-pill);background:var(--card);color:var(--body)}
-.tools{font-size:var(--fs-small);line-height:var(--lh-small);color:var(--soft);margin-top:var(--s4)}
-.tools b{color:var(--ink);font-weight:600}
-@media(max-width:800px){.rs-sec{grid-template-columns:1fr;gap:var(--s4)}.rs-head{padding-top:var(--s7)}}
+.school h3 span{font-weight:400;color:var(--soft)}
+.school p{font-size:var(--fs-small);line-height:1.55;color:var(--soft);margin-top:var(--s1);max-width:46em}
+.sk{display:grid;grid-template-columns:72px minmax(0,1fr);gap:var(--s3) var(--s4);font-size:var(--fs-body)}
+.sk dt{font-weight:600;color:var(--ink)}
+.sk dd{color:var(--body)}
+@media(max-width:800px){.rs-sec{grid-template-columns:1fr;gap:var(--s4)}.rs-head{grid-template-columns:1fr;align-items:start}.rs-head .btn{justify-self:start}}
+@media(max-width:520px){.rs-wrap{margin-top:var(--s4);padding:0 var(--s3)}.rs-wrap::before{display:none}}
+/* entrance: the sheet settles, then each section rises in */
+@media(prefers-reduced-motion:no-preference){
+  .rs-paper{animation:rs-up .8s var(--ease) both}
+  .js-motion .rs-sec{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  .js-motion .rs-sec.in{opacity:1;transform:none}
+}
+@keyframes rs-up{from{opacity:0;transform:translateY(24px) scale(.99)}to{opacity:1;transform:none}}
 @media print{
   .nav,.foot,.btn{display:none}
-  body{background:#fff}
-  .rs-head{padding-top:0}
+  body,body::before{background:#fff}
+  .rs-wrap{margin:0;padding:0;max-width:none}.rs-wrap::before{display:none}
+  .rs-paper{border:0;box-shadow:none;animation:none}
+  .js-motion .rs-sec{opacity:1;transform:none}
   .rs-sec{break-inside:avoid;padding:var(--s4) 0}
 }
-
 </style>
 </head>
 <body>
@@ -77,82 +84,73 @@
 </header>
 
 <main>
-  <div class="rs-paper">
-  <section class="rs-head shell">
-    <div class="rs-top">
-      <div>
-        <h1>Edosa Leta</h1>
-        <p class="rs-meta">Senior UX Designer · Sunnyvale, CA · <a href="mailto:edokinfel@gmail.com">edokinfel@gmail.com</a></p>
-      </div>
-      <a class="btn" href="./assets/Edosa_Leta_Resume.pdf" download="Edosa_Leta_Resume.pdf">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
-        Download PDF
-      </a>
+  <div class="rs-wrap">
+  <article class="rs-paper">
+  <header class="rs-head">
+    <div>
+      <h1>Edosa Leta</h1>
+      <p class="rs-role">Designer for design systems and AI behavior</p>
+      <p class="rs-meta"><span>Senior UX Designer, Oracle</span><span>Sunnyvale, CA</span><a href="mailto:edokinfel@gmail.com">edokinfel@gmail.com</a><a href="https://www.linkedin.com/in/edosa-leta/" target="_blank" rel="noopener">LinkedIn</a></p>
     </div>
-  </section>
+    <a class="btn" href="./assets/Edosa_Leta_Resume.pdf" download="Edosa_Leta_Resume.pdf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+      Download PDF
+    </a>
+  </header>
 
-  <section class="rs-body shell">
-    <div class="rs-sec">
+  <div class="rs-body">
+    <section class="rs-sec">
       <h2>Summary</h2>
-      <p class="rs-sum">Senior UX Designer specializing in conversational AI and generative UI for enterprise products. Combines a CS/NLP background with prompt engineering and design systems governance to build the skill frameworks and component contracts that keep AI-generated interfaces accessible, on-brand, and structurally reliable at scale.</p>
-    </div>
+      <p class="rs-sum">I turn Oracle&rsquo;s Redwood design guidelines into skills and prompts that AI models follow, and I build the evaluators that check what they produce. A master&rsquo;s in computer science and a trained translation model behind me mean I can work with engineers and researchers in their own terms.</p>
+    </section>
 
-    <div class="rs-sec">
+    <section class="rs-sec">
       <h2>Experience</h2>
       <div>
       <div class="job">
-        <div class="job-h"><div><h3>Senior User Experience Designer · IC3</h3><span>Oracle · Redwood City, CA</span></div><time>May 2023 to present</time></div>
+        <div class="job-h"><h3>Senior UX Designer <span>· Redwood Design System</span></h3><time>May 2023 to present</time></div>
+        <p class="job-r">Oracle · Redwood City, CA</p>
         <ul>
-          <li>Defined Oracle Redwood’s AI interaction pattern library, establishing guidelines for response formatting and trust standards adopted by product teams.</li>
-          <li>Designed a versioned skill-governance system for enterprise applications using an eight-intent taxonomy and automated lint gates, ensuring accessible UI.</li>
-          <li>Created user flows and interaction patterns for multi-step AI agents, collaborating with engineering for precise implementation.</li>
-          <li>Developed an AI accessibility agent based on Oracle’s Redwood guide, leading research on bias across demographics to inform inclusive design.</li>
-          <li>Published agent evaluation guidelines addressing task completion, response quality, and failure modes, giving teams effective quality measurement frameworks.</li>
-          <li>Contributed interaction patterns and component guidelines for chat and Oracle AI Agent Studio, integrating them into the Redwood design system for broader reuse.</li>
+          <li>Drive design for <b>Fusion Agentic Applications (Fusion Claw)</b>, one of the org&rsquo;s top priorities, and help build the layer that turns model output into UI at runtime.</li>
+          <li>Wrote the design rules AI follows when it builds UI: an eight-intent taxonomy, usage rules for each component and a shared vocabulary for facts, estimates and risks. Lint gates enforce them, so the rules are checked and not only documented.</li>
+          <li>Built a UI QA evaluator that checks AI-generated screens against the design system and style guide, suggests fixes and reports quality metrics.</li>
+          <li>Turned Redwood design, voice and tone guidelines into skills, system prompts and guardrails used by agents across several products and in Oracle AI Agent Studio.</li>
+          <li>Proposed cached prompt prefixes and two-tier guardrails to cut the token cost of always-on skills.</li>
+          <li>Work with architects and engineers on bias detection and an accessibility agent that uses retrieval.</li>
+          <li>Wrote UI strings and component guidelines with the information development team, in a form both people and models can follow.</li>
+          <li>Test Figma Agents for the design system team and send feedback to Figma.</li>
         </ul>
       </div>
       <div class="job">
-        <div class="job-h"><div><h3>User Experience Designer · Intern</h3><span>Oracle · Redwood City, CA</span></div><time>May to Aug 2022</time></div>
+        <div class="job-h"><h3>UX Design Intern</h3><time>May to Aug 2022</time></div>
+        <p class="job-r">Oracle · Redwood City, CA</p>
         <ul>
-          <li>Conducted 12 one-hour user research sessions using Oracle’s digital assistant, uncovering insights into conversational interaction patterns to inform design improvements.</li>
-          <li>Proposed and designed a research concept for a digital assistant that includes diverse English-speaking user groups, ensuring broader user accessibility.</li>
-          <li>Researched unconscious bias in conversational AI to identify gaps and propose mitigations for bias in digital assistant models, enhancing model fairness.</li>
+          <li>Ran 12 research sessions with users of Oracle&rsquo;s digital assistant and reported where conversations broke down.</li>
+          <li>Researched unconscious bias in conversational AI and proposed ways to reduce it.</li>
         </ul>
       </div>
       </div>
-    </div>
+    </section>
 
-    <div class="rs-sec">
-      <h2>Projects</h2>
-      <div>
-      <div class="job">
-        <div class="job-h"><div><h3>English–Amharic neural machine translation</h3><span>Capstone project · African Leadership University</span></div><time>Dec 2020 to May 2021</time></div>
-        <ul>
-          <li>Trained and iterated an English–Amharic neural machine translation model using JoeyNMT across 20+ training runs (about 6 hours each).</li>
-          <li>Collected and translated about 10,000 entries from a source dataset, improving translation accuracy by 5% on the BLEU score.</li>
-        </ul>
-      </div>
-      </div>
-    </div>
-
-    <div class="rs-sec">
+    <section class="rs-sec">
       <h2>Education</h2>
       <div>
-        <div class="school"><h3>M.S. in Computer Science</h3><p>University of Maryland, Baltimore County · 2023</p><p>Coursework: Human-Centered Computing, Design Thinking, Design and Analysis of Algorithms, Advanced Computer Networks</p></div>
-        <div class="school"><h3>B.S. in Computer Science</h3><p>African Leadership University, Kigali · 2021</p></div>
+        <div class="school"><h3>M.S. Computer Science <span>· University of Maryland, Baltimore County</span></h3><p>2023 · Human-Centered Computing, Design Thinking, Algorithms</p></div>
+        <div class="school"><h3>B.S. Computer Science <span>· African Leadership University</span></h3><p>2021 · Capstone on English to Amharic translation: built a 10,000-entry dataset, ran more than 20 training runs and raised the BLEU score by 5%.</p></div>
       </div>
-    </div>
+    </section>
 
-    <div class="rs-sec">
+    <section class="rs-sec">
       <h2>Skills</h2>
-      <div>
-        <div class="skills">
-          <span>AI interaction design</span><span>Conversational AI governance</span><span>Generative AI prompt engineering</span><span>User research methodologies</span><span>Product management</span><span>Usability testing</span><span>Design patterns</span>
-        </div>
-        <p class="tools"><b>Tools:</b> Figma, Jira, Oracle AI Agent Studio, Codex</p>
-      </div>
-    </div>
-  </section>
+      <dl class="sk">
+        <dt>Design</dt><dd>Design systems, interaction design, prototyping, accessibility</dd>
+        <dt>AI</dt><dd>Prompts, skills, guardrails, evals, RAG, bias detection</dd>
+        <dt>Code</dt><dd>Python, React, TypeScript</dd>
+        <dt>Tools</dt><dd>Figma, Codex, Claude, Oracle AI Agent Studio</dd>
+      </dl>
+    </section>
+  </div>
+  </article>
   </div>
 </main>
 
@@ -170,6 +168,12 @@
   </div>
 </footer>
 
-<script src="./theme.js?v=68"></script>
+<script src="./theme.js?v=70"></script>
+<script>
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+document.documentElement.classList.add('js-motion');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rs-sec').forEach(function(el){io.observe(el)})})();
+</script>
 </body>
 </html>
