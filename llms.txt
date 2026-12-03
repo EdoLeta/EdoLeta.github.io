@@ -1,0 +1,19 @@
+# Edosa Leta
+
+> Senior UX Designer on Oracle's Redwood Design System, based in Sunnyvale, CA. Designs how enterprise AI agents behave and present results: display skills, component rules, governance checks and evaluations for Oracle Fusion's AI.
+
+## Work
+- [Fusion Claw: how AI agents present results](https://edosaleta.com/case-agentic-applications): display skill, component selection and governance for Oracle Fusion agents
+- [Metrics and evaluations for conversational quality](https://edosaleta.com/case-metrics-evals): single-turn and multi-turn quality metrics
+- [Guideline: building high-quality AI responses](https://edosaleta.com/case-response-quality): Oracle's AI response standard, shipped as prompt blocks
+- [AI Agent Studio: reusable skills](https://edosaleta.com/case-agent-studio-skills): plug-in skills for voice, bias and formatting
+- [Unconscious bias in conversational AI](https://edosaleta.com/case-internship): research internship, 2022
+
+## Independent projects
+- [KY Farms](https://edosaleta.com/case-ky-farms): bilingual field journal and storefront for a family farm in Ethiopia
+- [Sesame Street, in Amharic](https://edosaleta.com/case-sesame-street)
+
+## Profile
+- [Resume](https://edosaleta.com/resume)
+- [LinkedIn](https://www.linkedin.com/in/edosa-leta/)
+- [GitHub](https://github.com/EdoLeta)

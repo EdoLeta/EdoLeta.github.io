@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edosaleta.com/sitemap.xml
