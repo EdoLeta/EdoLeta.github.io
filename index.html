@@ -43,7 +43,7 @@
 </script>
 <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
 <script>try{var d=document.documentElement,t=localStorage.getItem("theme");d.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");var b=new URLSearchParams(location.search).get("bg");if(b)sessionStorage.setItem("bg",b);b=b||sessionStorage.getItem("bg");if(b)d.dataset.bg=b}catch(e){}</script>
-<link rel="stylesheet" href="./site.css?v=78" />
+<link rel="stylesheet" href="./site.css?v=85" />
 <style>
 /* ---- hero: one line, said plainly; it streams in like an agent answering ---- */
 .hero{position:relative;isolation:isolate;overflow-x:clip;min-height:calc(100svh - 57px);display:flex;align-items:center;padding-top:var(--s7);padding-bottom:calc(var(--s8) + var(--s5))}
@@ -59,7 +59,7 @@
 .cue:hover{border-color:var(--ink)}
 .cue.gone{animation:none;opacity:0;transform:translate(-50%,10px);pointer-events:none}
 @media(max-width:860px){.cue{display:none}}
-.hello{font-size:clamp(36px,5vw,64px);font-weight:600;letter-spacing:-.04em;line-height:1.06;max-width:13em}
+.hello{font-size:clamp(40px,5.6vw,72px);font-weight:400;letter-spacing:-.02em;line-height:1.02;max-width:13em}
 .hello .hl{color:var(--accent)}
 .hero-p{font-size:var(--fs-title);line-height:var(--lh-prose);color:var(--body);max-width:32em;margin-top:var(--s7)}
 .hero-links{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s5);margin-top:var(--s6)}
@@ -235,6 +235,6 @@
   addEventListener('scroll', on, { passive: true }); on();
 })();
 </script>
-<script src="./theme.js?v=70"></script>
+<script src="./theme.js?v=72"></script>
 </body>
 </html>

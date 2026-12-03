@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://edosaleta.com/life-explorations" />
 <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
 <script>try{var d=document.documentElement,t=localStorage.getItem("theme");d.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
-<link rel="stylesheet" href="./site.css?v=78" />
+<link rel="stylesheet" href="./site.css?v=85" />
 <style>
 :root{--clay:#2A1A13;--coffee:#4A2618;--crema:#B9824F;--wood:#8A5A36;--wood-d:#6B4227;--paper-c:#FBF7EE}
 .ex-head{padding-top:calc(var(--s8) + var(--s5));padding-bottom:var(--s6)}
@@ -384,6 +384,6 @@ function card(c,idx){
 const deck=document.getElementById('deck'),hang=document.getElementById('hang');
 CARDS.forEach((c,i)=>{deck.appendChild(card(c,i));const s=document.createElement('div');s.className='slot';s.innerHTML='<span class="peg" aria-hidden="true"></span>';s.appendChild(card(c,i+10));hang.appendChild(s)});
 </script>
-<script src="./theme.js?v=70"></script>
+<script src="./theme.js?v=72"></script>
 </body>
 </html>
