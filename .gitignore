@@ -20,3 +20,9 @@ design-references/
 
 # local design previews, not published
 redesign/
+
+# old pages kept locally, not published
+backups/
+lab.html
+play.html
+projects.html
