@@ -6,7 +6,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Resume · Edosa Leta</title>
-<meta name="description" content="Resume of Edosa Leta, senior UX designer at Oracle working on design systems and AI behavior." />
+<meta name="description" content="Resume of Edosa Leta, product and conversation designer for AI agents at Oracle." />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://edosaleta.com/resume" />
 <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
@@ -49,10 +49,11 @@
 .school h3{font-size:var(--fs-title);line-height:var(--lh-title);font-weight:600;letter-spacing:-.015em}
 .school h3 span{font-weight:400;color:var(--soft)}
 .school p{font-size:var(--fs-small);line-height:1.55;color:var(--soft);margin-top:var(--s1);max-width:46em}
-.sk{display:grid;grid-template-columns:72px minmax(0,1fr);gap:var(--s3) var(--s4);font-size:var(--fs-body)}
+.sk{display:grid;grid-template-columns:150px minmax(0,1fr);gap:var(--s3) var(--s4);font-size:var(--fs-body)}
 .sk dt{font-weight:600;color:var(--ink)}
 .sk dd{color:var(--body)}
 @media(max-width:800px){.rs-sec{grid-template-columns:1fr;gap:var(--s4)}.rs-head{grid-template-columns:1fr;align-items:start}.rs-head .btn{justify-self:start}}
+@media(max-width:520px){.sk{grid-template-columns:1fr;gap:var(--s1)}.sk dd + dt{margin-top:var(--s3)}}
 @media(max-width:520px){.rs-wrap{margin-top:var(--s4);padding:0 var(--s3)}.rs-wrap::before{display:none}}
 /* entrance: the sheet settles, then each section rises in */
 @media(prefers-reduced-motion:no-preference){
@@ -74,14 +75,14 @@
 <meta property="og:site_name" content="Edosa Leta" />
 <meta property="og:url" content="https://edosaleta.com/resume" />
 <meta property="og:title" content="Resume · Edosa Leta" />
-<meta property="og:description" content="Resume of Edosa Leta, senior UX designer at Oracle working on design systems and AI behavior." />
+<meta property="og:description" content="Resume of Edosa Leta, product and conversation designer for AI agents at Oracle." />
 <meta property="og:image" content="https://edosaleta.com/assets/og-card.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Edosa Leta, Senior UX Designer at Oracle" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Resume · Edosa Leta" />
-<meta name="twitter:description" content="Resume of Edosa Leta, senior UX designer at Oracle working on design systems and AI behavior." />
+<meta name="twitter:description" content="Resume of Edosa Leta, product and conversation designer for AI agents at Oracle." />
 <meta name="twitter:image" content="https://edosaleta.com/assets/og-card.jpg" />
 <script type="application/ld+json">
 {
@@ -89,7 +90,7 @@
   "@type": "ProfilePage",
   "name": "Resume · Edosa Leta",
   "url": "https://edosaleta.com/resume",
-  "description": "Resume of Edosa Leta, senior UX designer at Oracle working on design systems and AI behavior.",
+  "description": "Resume of Edosa Leta, product and conversation designer for AI agents at Oracle.",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://edosaleta.com/#edosa",
@@ -120,7 +121,7 @@
   <header class="rs-head">
     <div>
       <h1>Edosa Leta</h1>
-      <p class="rs-role">Designer for design systems and AI behavior</p>
+      <p class="rs-role">Product and Conversation Designer for AI Agents</p>
       <p class="rs-meta"><span>Senior UX Designer, Oracle</span><span>Sunnyvale, CA</span><a href="mailto:edokinfel@gmail.com">edokinfel@gmail.com</a><a href="https://www.linkedin.com/in/edosa-leta/" target="_blank" rel="noopener">LinkedIn</a></p>
     </div>
     <a class="btn" href="./assets/Edosa_Leta_Resume.pdf" download="Edosa_Leta_Resume.pdf">
@@ -132,7 +133,7 @@
   <div class="rs-body">
     <section class="rs-sec">
       <h2>Summary</h2>
-      <p class="rs-sum">I turn Oracle&rsquo;s Redwood design guidelines into skills and prompts that AI models follow, and I build the evaluators that check what they produce. A master&rsquo;s in computer science and a trained translation model behind me mean I can work with engineers and researchers in their own terms.</p>
+      <p class="rs-sum">Product and conversation designer with 3+ years at Oracle, working where AI behavior, design systems and product strategy meet. AI generates something different every time; I make that output predictable, accessible and on-brand at enterprise scale by turning design intent into rules agents follow and code enforces. I make product calls with PMs and prototype in code with engineers. I trained as a computer scientist, so I speak both design and engineering.</p>
     </section>
 
     <section class="rs-sec">
@@ -142,22 +143,22 @@
         <div class="job-h"><h3>Senior UX Designer <span>· Redwood Design System</span></h3><time>May 2023 to present</time></div>
         <p class="job-r">Oracle · Redwood City, CA</p>
         <ul>
-          <li>Drive design for <b>Fusion Agentic Applications (Fusion Claw)</b>, one of the org&rsquo;s top priorities, and help build the layer that turns model output into UI at runtime.</li>
-          <li>Wrote the design rules AI follows when it builds UI: an eight-intent taxonomy, usage rules for each component and a shared vocabulary for facts, estimates and risks. Lint gates enforce them, so the rules are checked and not only documented.</li>
-          <li>Built a UI QA evaluator that checks AI-generated screens against the design system and style guide, suggests fixes and reports quality metrics.</li>
-          <li>Turned Redwood design, voice and tone guidelines into skills, system prompts and guardrails used by agents across several products and in Oracle AI Agent Studio.</li>
+          <li>Drive design for <b>Agentic Apps (Fusion Claw)</b>, a top org priority, and set product direction with PMs and engineering.</li>
+          <li>Help build the generative UI translation layer that turns model output into Redwood UI at runtime: the model declares intent and the render layer owns presentation.</li>
+          <li>Standardized AI-generated artifacts across HCM, SCM and EPM with an 8-intent taxonomy and component contracts, enforced in code by lint gates.</li>
+          <li>Turned Redwood design, voice and tone guidelines into skills, system prompts and guardrails used across products and by external customers in Oracle AI Agent Studio.</li>
+          <li>Wrote the implementation guidelines PMs, designers and developers use to take an AI feature from idea to build.</li>
+          <li>Built reusable agents for accessibility (RAG), voice and tone, and a Slack agent for design system questions.</li>
+          <li>Built a UI QA evaluator that audits AI-generated screens against the design system and reports quality metrics.</li>
           <li>Proposed cached prompt prefixes and two-tier guardrails to cut the token cost of always-on skills.</li>
-          <li>Work with architects and engineers on bias detection and an accessibility agent that uses retrieval.</li>
-          <li>Wrote UI strings and component guidelines with the information development team, in a form both people and models can follow.</li>
-          <li>Test Figma Agents for the design system team and send feedback to Figma.</li>
         </ul>
       </div>
       <div class="job">
-        <div class="job-h"><h3>UX Design Intern</h3><time>May to Aug 2022</time></div>
+        <div class="job-h"><h3>UX Design Intern <span>· Conversational AI</span></h3><time>May to Aug 2022</time></div>
         <p class="job-r">Oracle · Redwood City, CA</p>
         <ul>
-          <li>Ran 12 research sessions with users of Oracle&rsquo;s digital assistant and reported where conversations broke down.</li>
-          <li>Researched unconscious bias in conversational AI and proposed ways to reduce it.</li>
+          <li>Ran 12 research sessions with Oracle digital assistant users to map where multi-turn conversations broke down.</li>
+          <li>Researched unconscious bias in conversational AI responses and proposed ways to reduce it.</li>
         </ul>
       </div>
       </div>
@@ -166,18 +167,19 @@
     <section class="rs-sec">
       <h2>Education</h2>
       <div>
-        <div class="school"><h3>M.S. Computer Science <span>· University of Maryland, Baltimore County</span></h3><p>2023 · Human-Centered Computing, Design Thinking, Algorithms</p></div>
-        <div class="school"><h3>B.S. Computer Science <span>· African Leadership University</span></h3><p>2021 · Capstone on English to Amharic translation: built a 10,000-entry dataset, ran more than 20 training runs and raised the BLEU score by 5%.</p></div>
+        <div class="school"><h3>M.S. Computer Science <span>· University of Maryland, Baltimore County</span></h3><p>Aug 2021 to May 2023 · Paper: &ldquo;Information Retrieval in Large Language Models,&rdquo; on unconscious bias in LLM responses.</p></div>
+        <div class="school"><h3>B.S. Computer Science <span>· African Leadership University</span></h3><p>Aug 2017 to May 2021 · Capstone: English to Amharic machine translation. Built a 10,000-entry dataset and raised BLEU 5%.</p></div>
       </div>
     </section>
 
     <section class="rs-sec">
       <h2>Skills</h2>
       <dl class="sk">
-        <dt>Design</dt><dd>Design systems, interaction design, prototyping, accessibility</dd>
-        <dt>AI</dt><dd>Prompts, skills, guardrails, evals, RAG, bias detection</dd>
-        <dt>Code</dt><dd>Python, React, TypeScript</dd>
-        <dt>Tools</dt><dd>Figma, Codex, Claude, Oracle AI Agent Studio</dd>
+        <dt>AI and LLMs</dt><dd>Context engineering, agent skills, system prompts, guardrails, LLM evals, RAG, generative UI, Claude, Codex, Oracle AI Agent Studio</dd>
+        <dt>Conversational AI</dt><dd>Conversation design, multi-turn dialogue, voice and tone, human-AI interaction</dd>
+        <dt>Design</dt><dd>Design systems, Figma, component contracts, accessibility, user research</dd>
+        <dt>Prototyping</dt><dd>AI-assisted prototyping, React, TypeScript, Python, JSON Schema</dd>
+        <dt>Leadership</dt><dd>Product direction, stakeholder alignment, cross-functional collaboration, design governance</dd>
       </dl>
     </section>
   </div>
