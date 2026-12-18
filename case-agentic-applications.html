@@ -2,7 +2,7 @@
 <html lang="en" data-page="work">
 <head>
 <meta charset="UTF-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; media-src 'self'; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; media-src 'self'; connect-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Fusion Claw: how AI agents present results · Edosa Leta</title>
@@ -11,7 +11,7 @@
 <link rel="canonical" href="https://edosaleta.com/case-agentic-applications" />
 <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
 <script>try{var d=document.documentElement,t=localStorage.getItem("theme");d.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");var b=new URLSearchParams(location.search).get("bg");if(b)sessionStorage.setItem("bg",b);b=b||sessionStorage.getItem("bg");if(b)d.dataset.bg=b}catch(e){}</script>
-<link rel="stylesheet" href="./site.css?v=85" />
+<link rel="stylesheet" href="./site.css?v=102" />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Edosa Leta" />
 <meta property="og:url" content="https://edosaleta.com/case-agentic-applications" />
@@ -66,153 +66,154 @@
     <a class="back-link" href="./work">&larr; Work</a>
     <div class="cs-top">
       <div class="cs-top-t">
-        <p class="kind">Oracle Fusion Claw &middot; Outcome framework</p>
-        <h1>How AI agents present their results in Oracle Fusion</h1>
-        <p>I designed the skills that decide how Oracle Fusion shows an agent&rsquo;s results: which component fits the question, what goes in it, and the checks it must pass before it reaches the user.</p>
+        <p class="kind">Oracle Fusion Claw &middot; Display layer</p>
+        <h1>How should an AI agent show its answer?</h1>
+        <p>I defined the layer between Oracle Fusion&rsquo;s AI agents and its UI. The agent&rsquo;s code returns data; my display skills decide which Redwood component fits the answer and what goes in it, and checks in code confirm the result before it reaches the user.</p>
         <dl class="fc-facts">
           <div><dt>Role</dt><dd>Display skills, content and governance</dd></div>
           <div><dt>Partners</dt><dd>Engineering, Redwood design system</dd></div>
           <div><dt>Tools</dt><dd>Figma, Codex, Claude</dd></div>
         </dl>
       </div>
-      <figure class="cs-thumb"><img src="./assets/thumbs/fusion-claw.webp" width="1200" height="720" alt="Agentic Home search screen beside a finished September payables Outcome" /></figure>
+      <figure class="cs-thumb"><img src="./assets/thumbs/fusion-claw.webp" width="1200" height="720" alt="Agentic Home search screen beside a finished September payables summary" /></figure>
     </div>
   </section>
 
   <section class="shell fc-beat" aria-labelledby="fc-p">
     <div class="fc-head">
       <p class="kind">Problem</p>
-      <h2 id="fc-p">The same question got a different answer every time</h2>
-      <p>The model decided both the content and the layout of every result, so answers drifted. Customers forward these results to their leadership, so &ldquo;usually right&rdquo; was not good enough.</p>
+      <h2 id="fc-p">One question in four formats</h2>
+      <p>HCM, SCM, CX and ERP each built their own skills. Ask any of them to compare, and the answer came back in a different shape.</p>
     </div>
-    <p class="fc-q">Three asks of the same question: <b>&ldquo;How much did AP change?&rdquo;</b></p>
-    <div class="fc-three">
-      <figure class="fc-a">
-        <div class="fc-a-body"><p>Looking at your payables data across August and September, there were movements across several liability types. Overall the balance increased by about <u>$2.4M</u>, roughly 28.6%.</p></div>
-        <figcaption>The number is buried in a paragraph.</figcaption>
-      </figure>
-      <figure class="fc-a">
-        <div class="fc-a-body"><ul><li>August: $8,400,000</li><li>September: $10,800,000</li><li>Change: up 28.6%</li></ul></div>
-        <figcaption>Same data, a new layout, and no headline.</figcaption>
-      </figure>
-      <figure class="fc-a">
-        <div class="fc-a-body"><table class="fc-generic"><thead><tr><th>Month</th><th>AP</th></tr></thead><tbody><tr><td>Aug</td><td>8.4M</td></tr><tr><td>Sep</td><td>10.8M</td></tr></tbody></table></div>
-        <figcaption>Generic styling that ignores Redwood.</figcaption>
-      </figure>
+    <ul class="fc-pillars">
+      <li><div class="who"><img class="av" src="./assets/fusion-claw/avatars/daniel.svg" width="44" height="44" alt="" /><p><small>HCM</small><b>Daniel Park</b>HR business partner</p></div><p class="rq">&ldquo;Compare these two candidates for the role.&rdquo;</p><div class="fc-wf para" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><p class="fm">Paragraphs</p></li>
+      <li><div class="who"><img class="av" src="./assets/fusion-claw/avatars/mateo.svg" width="44" height="44" alt="" /><p><small>SCM</small><b>Mateo Rivera</b>Procurement manager</p></div><p class="rq">&ldquo;Show overdue orders by supplier side by side.&rdquo;</p><div class="fc-wf bul" aria-hidden="true"><i></i><i></i><i></i><i></i></div><p class="fm">Bulleted list</p></li>
+      <li><div class="who"><img class="av" src="./assets/fusion-claw/avatars/maya.svg" width="44" height="44" alt="" /><p><small>CX</small><b>Maya Shah</b>Account manager</p></div><p class="rq">&ldquo;How do our renewal options differ?&rdquo;</p><div class="fc-wf tbl" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="fm">Raw-field table</p></li>
+      <li><div class="who"><img class="av" src="./assets/fusion-claw/avatars/elena.svg" width="44" height="44" alt="" /><p><small>ERP</small><b>Elena Rossi</b>Finance controller</p></div><p class="rq">&ldquo;Are payables up or down from last month?&rdquo;</p><div class="fc-wf grid" aria-hidden="true"><i></i><i></i><i></i><i></i></div><p class="fm">Card grid</p></li>
+    </ul>
+    <div class="fc-tree" role="img" aria-label="One comparison request branches to four separate skills: HCM, SCM, CX and ERP">
+      <p class="root">Comparison request</p>
+      <ul><li>HCM skill</li><li>SCM skill</li><li>CX skill</li><li>ERP skill</li></ul>
+      <p class="cap">Each pillar maintained its own formatting rules.</p>
+    </div>
+  </section>
+
+  <section class="shell fc-beat" aria-labelledby="fc-v1">
+    <div class="fc-head">
+      <p class="kind">Proposal</p>
+      <h2 id="fc-v1">One shared display skill</h2>
+      <p>The first version was a single system prompt that all four pillars shared. For every Redwood component, it answered three questions.</p>
+    </div>
+    <div class="fc-merge" role="img" aria-label="The HCM, SCM, CX and ERP skills merge into one display skill, which answers three questions per component">
+      <ul aria-hidden="true"><li>HCM skill</li><li>SCM skill</li><li>CX skill</li><li>ERP skill</li></ul>
+      <svg class="in-l" viewBox="0 0 1000 80" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M125 0C125 45 500 30 500 80"/><path pathLength="1" d="M375 0C375 45 500 30 500 80"/><path pathLength="1" d="M625 0C625 45 500 30 500 80"/><path pathLength="1" d="M875 0C875 45 500 30 500 80"/></svg>
+      <p class="root" aria-hidden="true">Display skill</p>
+      <svg class="out-l" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M500 0C500 35 167 25 167 60"/><path pathLength="1" d="M500 0L500 60"/><path pathLength="1" d="M500 0C500 35 833 25 833 60"/></svg>
+    </div>
+    <ol class="fc-trio">
+      <li><b>Usage guidelines</b><span>What task does it support?</span></li>
+      <li><b>Selection criteria</b><span>When should the agent use it?</span></li>
+      <li><b>Component rules</b><span>Which fields and limits apply?</span></li>
+    </ol>
+  </section>
+
+  <section class="shell fc-beat" aria-labelledby="fc-it">
+    <div class="fc-head">
+      <p class="kind">Iteration</p>
+      <h2 id="fc-it">What did each request cost?</h2>
+      <p>Every request carried the full display skill, so we paid for the same instructions each time. Some rules did not need the model at all.</p>
+    </div>
+    <div class="fc-cost">
+      <div class="fc-cost-h" aria-hidden="true"><span>User request</span><span>Full system prompt, sent every time</span></div>
+      <div class="row"><p><b>Maya</b>How do our renewal options differ?</p><p class="pr"><small>Usage guidelines &middot; Selection criteria &middot; Component rules</small>&hellip; <mark>Limit comparison tables to four options.</mark> &hellip;</p></div>
+      <div class="row"><p><b>Daniel</b>Compare these two candidates for the role.</p><p class="pr"><small>Usage guidelines &middot; Selection criteria &middot; Component rules</small>&hellip; <mark>Limit comparison tables to four options.</mark> &hellip;</p></div>
+      <div class="row"><p><b>Elena</b>Are payables up or down from last month?</p><p class="pr"><small>Usage guidelines &middot; Selection criteria &middot; Component rules</small>&hellip; <mark>Limit comparison tables to four options.</mark> &hellip;</p></div>
+      <p class="fc-note">Could code check this instead?</p>
+    </div>
+    <div class="fc-split">
+      <div>
+        <p class="k">System prompt</p><h3>Rules that need judgment</h3><p class="d">The format and wording depend on the request.</p>
+        <dl><div><dt>Component selection</dt><dd>Choose a component that fits the request.</dd></div><div><dt>Wording</dt><dd>Adapt the language to the user&rsquo;s role.</dd></div></dl>
+      </div>
+      <div>
+        <p class="k">Lint gate</p><h3>Rules code can count</h3><p class="d">Code counts the options before the table is shown.</p>
+        <dl><div><dt>Option limit</dt><dd><mark>Limit comparison tables to four options.</mark></dd></div><div class="ok"><dt>4 options</dt><dd>Pass</dd></div><div class="no"><dt>5 options</dt><dd>Blocked</dd></div></dl>
+      </div>
     </div>
   </section>
 
   <section class="shell fc-beat" aria-labelledby="fc-d">
     <div class="fc-head">
-      <p class="kind">Approach</p>
-      <h2 id="fc-d">The agent picks the answer type. The product formats it.</h2>
-      <p>The model only says what kind of answer it is giving. Formatting rules live in schema and code, so results stay consistent whatever the model writes. Pick a request to see its format.</p>
+      <p class="kind">Solution</p>
+      <h2 id="fc-d">A shared display layer</h2>
+      <p>Pillar teams keep their logic and data. The shared layer holds the display rules, and Redwood renders the result.</p>
     </div>
-    <div class="fc-demo" data-tabs>
-      <div class="fc-rail">
-        <p class="fc-rail-k">Pick a request</p>
-        <div class="fc-tabs" role="tablist" aria-label="Requests">
-          <button type="button" role="tab" id="dt-1" aria-controls="dp-1" aria-selected="false" tabindex="-1"><span class="q">How much did AP change?</span><span class="f">Plain answer</span></button>
-          <button type="button" role="tab" id="dt-2" aria-controls="dp-2" aria-selected="false" tabindex="-1"><span class="q">What drove the increase?</span><span class="f">Chart</span></button>
-          <button type="button" role="tab" id="dt-3" aria-controls="dp-3" aria-selected="false" tabindex="-1"><span class="q">Give me the exact breakdown.</span><span class="f">Table</span></button>
-          <button type="button" role="tab" id="dt-4" aria-controls="dp-4" aria-selected="true" tabindex="0"><span class="q">Investigate and recommend a next step.</span><span class="f">Outcome</span></button>
-        </div>
-      </div>
-      <div class="fc-ans">
-        <section role="tabpanel" id="dp-1" aria-labelledby="dt-1" hidden>
-          <div class="fc-ans-top">Plain answer</div>
-          <div class="fc-res"><h3>AP rose by $2.4M.</h3><p class="sum">From $8.4M in August to $10.8M in September, up 28.6%.</p><p class="fc-ev">Source: month-end AP ledger, August and September.</p></div>
-          <div class="fc-rule"><p><b>Get a fact.</b> One sentence gives the change and both balances together.</p></div>
-        </section>
-        <section role="tabpanel" id="dp-2" aria-labelledby="dt-2" hidden>
-          <div class="fc-ans-top">Chart</div>
-          <div class="fc-res"><h3>Operating expenses drove most of it.</h3><p class="sum">Contribution to the increase, USD millions.</p>
-            <ol class="fc-bars" aria-label="Increase by driver">
-              <li><div class="l"><span>Operating expenses</span><b>$1.5M</b></div><div class="t"><i style="--w:100%"></i></div></li>
-              <li><div class="l"><span>Trade payables</span><b>$0.6M</b></div><div class="t"><i style="--w:40%"></i></div></li>
-              <li><div class="l"><span>Capital invoices</span><b>$0.3M</b></div><div class="t"><i style="--w:20%"></i></div></li>
-            </ol></div>
-          <div class="fc-rule"><p><b>See the biggest driver.</b> A zero-based bar chart shows relative size, largest first, with exact values on every bar.</p></div>
-        </section>
-        <section role="tabpanel" id="dp-3" aria-labelledby="dt-3" hidden>
-          <div class="fc-ans-top">Table</div>
-          <div class="fc-res"><h3>Three drivers added up to $2.4M.</h3><p class="sum">September versus August. Shares are of the net increase.</p>
-            <table class="fc-tbl"><thead><tr><th scope="col">Driver</th><th scope="col">Change</th><th scope="col">Share</th></tr></thead>
-              <tbody><tr><th scope="row">Operating expenses</th><td>$1.5M</td><td>62.5%</td></tr><tr><th scope="row">Trade payables</th><td>$0.6M</td><td>25.0%</td></tr><tr><th scope="row">Capital invoices</th><td>$0.3M</td><td>12.5%</td></tr></tbody>
-              <tfoot><tr><th scope="row">Total</th><td>$2.4M</td><td>100%</td></tr></tfoot></table></div>
-          <div class="fc-rule"><p><b>Compare exact values.</b> A table aligns amounts and shares so the reader can check the total.</p></div>
-        </section>
-        <section role="tabpanel" id="dp-4" aria-labelledby="dt-4">
-          <div class="fc-ans-top">Outcome</div>
-          <div class="fc-res"><h3>AP rose by $2.4M.</h3><p class="sum">Operating expenses drove most of the increase. Review the largest driver before the next close.</p>
-            <dl class="fc-metrics"><div><dt>August</dt><dd>$8.4M</dd></div><div><dt>September</dt><dd>$10.8M</dd></div><div><dt>Largest driver</dt><dd>$1.5M</dd></div></dl>
-            <div class="fc-rec"><small>Recommended next step</small><b>Review North Distribution invoice cutoffs</b></div>
-            <p class="fc-ev">Evidence: AP ledger and cost-center reconciliation. $10.8M &minus; $8.4M = $2.4M.</p></div>
-          <div class="fc-rule"><p><b>Review and decide.</b> An Outcome keeps the answer, the next step and the evidence in one place.</p></div>
-        </section>
-      </div>
+    <div class="fc-layer">
+      <div><p class="k">Pillar teams</p><h3>Business skill</h3><ul><li>Business logic</li><li>Context data</li></ul></div>
+      <div><p class="k">Design time</p><h3>Shared rules</h3><ul><li>System prompt</li><li>Lint gate</li></ul></div>
+      <div><p class="k">Runtime</p><h3>Redwood UI</h3><ul><li>Table</li><li>Chart</li><li>Card</li></ul></div>
     </div>
   </section>
 
   <section class="shell fc-beat" aria-labelledby="fc-w">
     <div class="fc-head">
       <p class="kind">Walkthrough</p>
-      <h2 id="fc-w">A payables review in Fusion</h2>
-      <p>What happens behind each screen: how the skill reads intent, selects components and checks the result before it reaches the user. The example is one payables question.</p>
+      <h2 id="fc-w">Inside Fusion Claw</h2>
+      <p>Each step pairs a screen with the rule behind it.</p>
     </div>
-    <nav class="fc-index" aria-label="Jump to a part"><ol><li><a href="#ch-ds" data-jump="ds"><span>01</span>Display skills in action</a></li><li><a href="#ch-oc" data-jump="oc"><span>02</span>Outcome</a></li><li><a href="#ch-cx" data-jump="cx"><span>03</span>Codex</a></li><li><a href="#ch-fi" data-jump="fi"><span>04</span>Files</a></li><li><a href="#ch-mo" data-jump="mo"><span>05</span>Mobile</a></li></ol></nav>
+    <nav class="fc-index" aria-label="Jump to a part"><ol><li><a href="#ch-ds" data-jump="ds"><span>01</span>Display skills</a></li><li><a href="#ch-hm" data-jump="hm"><span>02</span>Agentic Home</a></li><li><a href="#ch-cx" data-jump="cx"><span>03</span>Codex</a></li><li><a href="#ch-as" data-jump="as"><span>04</span>Artifact skills</a></li><li><a href="#ch-ev" data-jump="ev"><span>05</span>UI evaluator</a></li></ol></nav>
     <div class="fc-scrolly" data-flow>
       <article class="fc-st" data-ch="ds" id="ch-ds">
-        <div class="fc-st-t"><span class="n">Display skills &middot; 1 of 3</span><h3>Intent first</h3><p>Before the agent writes a word, the display skill classifies the request against the intent taxonomy I defined. A question like this one is a single fact that changed over time.</p><p>The agent only declares that intent. It never decides the layout itself, which is what keeps the same question from coming back in a different shape each time.</p></div>
+        <div class="fc-st-t"><h3>Intent first</h3><ul class="fc-pts"><li>The format follows what the user is asking, not how the model words its answer</li><li>Intent and layout are separate, so a model upgrade doesn&rsquo;t change how answers look</li><li>One taxonomy across HCM, SCM, CX and ERP gives the same question the same shape everywhere</li></ul></div>
         <figure class="fc-panel"><img src="./assets/fusion-claw/screens/payables-start.webp" width="1440" height="811" alt="Agentic Home asking What would you like to work on, with a payables question typed in" /></figure>
       </article>
       <article class="fc-st" data-ch="ds">
-        <div class="fc-st-t"><span class="n">Display skills &middot; 2 of 3</span><h3>Component selection</h3><p>Each intent maps to a component through selection rules written into the skill. A fact with parts gets a headline number and a breakdown bar, not a paragraph.</p><p>The skill also sets the content order: the total first, the parts second, and a suggested follow-up last. The agent fills in the values; the rules decide where they go.</p></div>
+        <div class="fc-st-t"><h3>Component selection</h3><ul class="fc-pts"><li>Finding the right component for each intent</li><li>Controlling how much content goes in, so long text or extra rows never break the component</li><li>Ordering content so the finding comes first and details follow</li><li>Keeping exact values available next to any chart</li><li>Offering a next step when one fits</li></ul></div>
         <figure class="fc-panel"><img src="./assets/fusion-claw/screens/payables-answer.webp" width="1440" height="811" alt="Answer: AP liabilities rose 2.4 million dollars in September, with a bar split by liability type and a Break it down button" /></figure>
       </article>
       <article class="fc-st" data-ch="ds">
-        <div class="fc-st-t"><span class="n">Display skills &middot; 3 of 3</span><h3>Governed output</h3><p>A comparison of three or more items selects a ranked bar chart with the exact values kept in a table. The agent returns this as widget JSON rather than free-form markup.</p><p>Before anything renders, the JSON is checked against a schema and lint rules: required fields, a zero-based axis, sorted values, and Redwood tokens for color and type. Output that fails is never shown.</p></div>
+        <div class="fc-st-t"><h3>Governed output</h3><ul class="fc-pts"><li>Voice and tone follow Oracle&rsquo;s guidelines in every answer</li><li>Plain language, with no internal field names or jargon</li><li>Bias checks on wording about people, like candidates and employees</li><li>Guardrails block actions the user has no rights to approve</li><li>Accessibility checks for contrast, labels and reading order</li><li>Output that fails a check never renders</li></ul></div>
         <figure class="fc-panel"><img src="./assets/fusion-claw/screens/agentic-home.webp" width="1440" height="832" alt="Cost-center breakdown: operating expenses rose 1.5 million dollars, led by North Distribution, with a ranked bar chart and a table" /></figure>
       </article>
-      <article class="fc-st tall" data-ch="oc" id="ch-oc">
-        <div class="fc-st-t"><span class="n">Outcome</span><h3>The Outcome contract</h3><p>An Outcome is the finished research Fusion Claw hands back after pulling data from the business and the user. Every Outcome follows a contract I designed: the finding, the completed work, the evidence and the recommended actions.</p><p>Because the structure is fixed in the contract, any agent that produces an Outcome gets the same hierarchy and the same components. Quality does not depend on how a particular model phrases its answer.</p></div>
-        <figure class="fc-panel"><div><img src="./assets/fusion-claw/screens/fusion-outcome.webp" width="1120" height="1424" alt="September payables review Outcome: the finding, four balances, completed work and recommended actions" /></div></figure>
+      <article class="fc-st" data-ch="hm" id="ch-hm">
+        <div class="fc-st-t"><h3>Supplier comparison</h3><ul class="fc-pts"><li>Each follow-up changes format because the question type changes, not because the model improvised</li><li>The same selection rules apply to every turn of the conversation, not just the first answer</li><li>Everything stays in one thread, so Mateo never rebuilds context</li></ul></div>
+        <figure class="fc-panel fc-vid"><video src="./assets/fusion-claw/demos/agentic-home.mp4" poster="./assets/fusion-claw/demos/agentic-home-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="Screen recording: a procurement manager compares supplier quotes in Agentic Home and gets a comparison table, a supplier card, a trend chart and a confirmation draft"></video></figure>
       </article>
       <article class="fc-st" data-ch="cx" id="ch-cx">
-        <div class="fc-st-t"><span class="n">Codex</span><h3>One skill, two surfaces</h3><p>The display skill is packaged as instructions plus assets, so it is not tied to one product. Fusion Claw uses it, and the same skill also runs in Codex.</p><p>In Codex the same intent, selection rules and checks apply, so a chat reply gets the ranked chart and the table in the same order as the product.</p></div>
+        <div class="fc-st-t"><h3>The rules extend to Codex</h3><ul class="fc-pts"><li>Packaging the rules as a skill made them portable across products</li><li>Prototypes in Codex match production, so design reviews judge what actually ships</li></ul></div>
         <figure class="fc-panel"><img src="./assets/fusion-claw/screens/codex-prototype.webp" width="1440" height="816" alt="Codex prototype with the ranked chart above the exact values inside a chat reply" /></figure>
       </article>
-      <article class="fc-st tall" data-ch="fi" id="ch-fi">
-        <div class="fc-st-t"><span class="n">Files</span><h3>File skills</h3><p>I wrote separate skills for the files people take out of Fusion: charts, PowerPoint decks and PDF briefs. Each one reuses the same intent and selection rules, then adds checks specific to its format.</p><p>Charts must use standard types, a zero-based axis and labeled values. Decks use editable layouts and are checked for clipped content and missing table headers. Briefs must carry the reporting period, source and caveat before they are produced.</p></div>
-        <figure class="fc-panel fc-pad fc-files">
-          <p class="fc-flab">Chart &middot; standard bar</p>
-          <div class="fc-chart"><p class="ct">AP increase by driver, August to September</p><p class="cs">USD millions</p>
-            <ol class="fc-bars" aria-label="AP increase by driver">
-              <li><div class="l"><span>Operating expenses</span><b>$1.5M</b></div><div class="t"><i style="--w:100%"></i></div></li>
-              <li><div class="l"><span>Trade payables</span><b>$0.6M</b></div><div class="t"><i style="--w:40%"></i></div></li>
-              <li><div class="l"><span>Capital invoices</span><b>$0.3M</b></div><div class="t"><i style="--w:20%"></i></div></li>
-            </ol></div>
-          <p class="fc-flab">PowerPoint &middot; close meeting deck</p>
-          <div class="fc-deck">
-            <div class="fc-slide open"><p class="lab">Alder Ridge Group &middot; September close</p><h4>Payables rose $2.4M</h4><p>From $8.4M in August to $10.8M in September.</p><p class="ft">Finance review <span>01</span></p></div>
-            <div class="fc-slide dec"><p class="lab">Decision for the close team</p><h4>Review invoice cutoffs at North Distribution</h4><p>It accounted for $780K of the $1.5M rise in operating expenses.</p>
-              <table aria-label="Drivers of the increase"><thead><tr><th scope="col">Driver</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">Operating expenses</th><td>+$1.50M</td></tr><tr><th scope="row">Trade payables</th><td>+$0.60M</td></tr><tr><th scope="row">Capital invoices</th><td>+$0.30M</td></tr></tbody></table>
-              <p class="ft">Finance review <span>02</span></p></div>
+      <div class="fc-break" id="ch-as">
+        <p class="kind">Artifact skills</p>
+        <h3>What about files the agent creates?</h3>
+        <p>The same rules extend beyond the chat window to charts and PowerPoint decks</p>
+      </div>
+      <article class="fc-st" data-ch="as">
+        <div class="fc-st-t"><h3>Chart skill</h3><ul class="fc-pts"><li>Selects the chart type from what the question needs to show</li><li>Themes every chart with the Redwood visual style guide: color, type and spacing</li><li>Applies charting best practices, like clear labels, honest axes and readable legends</li><li>Keeps exact values available when a chart alone isn&rsquo;t enough</li></ul></div>
+        <figure class="fc-panel fc-pad fc-charts">
+          <div class="fc-tm" role="img" aria-label="Treemap of revenue by region, colored by status">
+            <div class="r off" style="grid-area:na"><b>North America</b>$38M</div>
+            <div class="r off" style="grid-area:eu"><b>Europe</b>$32M</div>
+            <div class="r on" style="grid-area:co"><b>Corporate</b>$22M</div>
+            <div class="r on" style="grid-area:as"><b>Asia</b>$18M</div>
+            <div class="r on" style="grid-area:uk"><b>United Kingdom</b>$12M</div>
+            <div class="r risk" style="grid-area:la"><b>Latam</b>$8M</div>
+            <div class="r off" style="grid-area:me"><b>Middle East</b>$5M</div>
+            <div class="r on" style="grid-area:af"><b>Africa</b>$4M</div>
           </div>
-          <p class="fc-flab">PDF &middot; one-page brief</p>
-          <article class="fc-pdf" aria-label="September payables brief">
-            <p class="lab">Alder Ridge Group &middot; Finance</p><h4>September payables brief</h4><p class="per">Reporting period &middot; August to September</p>
-            <p class="fd">Payables rose <b>$2.40M</b>, up 28.6% from August. Operating expenses drove $1.50M of the increase.</p>
-            <dl><div><dt>August balance</dt><dd>$8.40M</dd></div><div><dt>September balance</dt><dd>$10.80M</dd></div></dl>
-            <h5>Recommended review</h5><p>Confirm North Distribution&rsquo;s largest invoices posted in the correct period. It accounted for $780K of the operating expense increase.</p>
-            <h5>Source and scope</h5><p>Month-end close ledger and cost-center reconciliation. Figures show net balance movement.</p>
-            <footer><span>September close</span><span>1 / 1</span></footer>
-          </article>
+          <p class="fc-key"><span class="off">Off track</span><span class="risk">At risk</span><span class="on">On track</span></p>
+          <svg class="fc-sk" viewBox="-90 0 700 205" role="img" aria-label="Sankey diagram: three sources of 180, 90 and 60 flow into three destinations of 190, 90 and 50"><g class="lk"><path class="a" d="M60 10 C260 10 260 10 460 10 L460 90 C260 90 260 90 60 90Z"/><path class="a" d="M60 90 C260 90 260 115 460 115 L460 125 C260 125 260 100 60 100Z"/><path class="b" d="M60 110 C260 110 260 90 460 90 L460 105 C260 105 260 125 60 125Z"/><path class="b" d="M60 125 C260 125 260 125 460 125 L460 150 C260 150 260 150 60 150Z"/><path class="b" d="M60 150 C260 150 260 170 460 170 L460 175 C260 175 260 155 60 155Z"/><path class="c" d="M60 165 C260 165 260 150 460 150 L460 160 C260 160 260 175 60 175Z"/><path class="c" d="M60 175 C260 175 260 175 460 175 L460 195 C260 195 260 195 60 195Z"/></g><g class="nd"><rect x="52" y="10" width="8" height="90"/><rect x="52" y="110" width="8" height="45"/><rect x="52" y="165" width="8" height="30"/><rect x="460" y="10" width="8" height="95"/><rect x="460" y="115" width="8" height="45"/><rect x="460" y="170" width="8" height="25"/></g><g class="tx"><text x="46" y="59" text-anchor="end">Source A <tspan>180</tspan></text><text x="46" y="136.5" text-anchor="end">Source B <tspan>90</tspan></text><text x="46" y="184" text-anchor="end">Source C <tspan>60</tspan></text><text x="474" y="61.5">Dest. A <tspan>190</tspan></text><text x="474" y="141.5">Dest. B <tspan>90</tspan></text><text x="474" y="186.5">Dest. C <tspan>50</tspan></text></g></svg>
         </figure>
       </article>
-      <article class="fc-st" data-ch="mo" id="ch-mo">
-        <div class="fc-st-t"><span class="n">Mobile</span><h3>Voice input</h3><p>On mobile, a spoken request goes through the same intent step, so the answer is selected and checked by the same rules as a typed one.</p><p>This work isn&rsquo;t fully released yet, so I&rsquo;m happy to walk through it in an interview.</p></div>
-        <figure class="fc-panel fc-phone"><img src="./assets/fusion-claw/screens/native-mobile.webp" width="380" height="827" alt="Native mobile first screen asking What's on your mind, with a suggested payables question" /></figure>
+      <article class="fc-st" data-ch="as">
+        <div class="fc-st-t"><h3>PowerPoint skill</h3><ul class="fc-pts"><li>Decks leave the product, so they carry the customer&rsquo;s brand, not Oracle&rsquo;s</li><li>Editable layouts make the agent&rsquo;s deck a draft people can finish, not a locked file</li></ul></div>
+        <figure class="fc-panel fc-pad">
+          <div class="fc-ppt"><p class="lg">ORACLE</p><h4>Workforce <span>Schedule</span> Balancing</h4><p class="st">Applied coverage outcomes for telemetry and medical surgical units</p><i aria-hidden="true"></i><p class="mt">Workforce summary &middot; August 28, 2026<br>Workforce manager</p></div>
+        </figure>
+      </article>
+      <article class="fc-st" data-ch="ev" id="ch-ev">
+        <div class="fc-st-t"><h3>UI evaluator</h3><ul class="fc-pts"><li>A browser extension that checks live screens in real time</li><li>Built for PMs, designers and developers reviewing what the agent generates</li><li>Measures each screen against the Redwood visual style guide and Figma references</li><li>Pins issues on the page, like clipped text or an internal field name used as a heading</li><li>A rescan after the fix confirms the screen is clean</li></ul></div>
+        <figure class="fc-panel fc-vid"><video src="./assets/fusion-claw/demos/ui-evaluator.mp4" poster="./assets/fusion-claw/demos/ui-evaluator-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="Screen recording: the UI evaluator flags a truncated prompt and an internal heading name, then rescans with no issues"></video></figure>
       </article>
     </div>
   </section>
@@ -221,24 +222,35 @@
     <div class="fc-head">
       <p class="kind">My role</p>
       <h2 id="fc-m">What I built</h2>
-      <p>Skills and rules the agent runs on, packaged so any team building on Fusion Claw can reuse them.</p>
+      <p>I packaged each one so any team building on Fusion Claw can reuse it.</p>
     </div>
-    <ul class="fc-made">
-      <li><b>Display skill for components</b><span>It reads what kind of answer the agent is giving and picks the Redwood component that fits, whether that is a number, a chart, a table or a full Outcome.</span></li>
-      <li><b>Content management</b><span>It decides what leads and what follows. The finding always comes first, exact values stay available, and the next step is offered.</span></li>
-      <li><b>Governance</b><span>Schema and lint gates, brand tokens and accessibility checks keep every result on brand, whatever the model writes.</span></li>
-      <li><b>File skills</b><span>Charts, PowerPoint decks and PDF briefs follow the same rules, so a finding looks the same wherever it goes.</span></li>
+    <ul class="fc-made six">
+      <li><b>Display skill for components</b><span>It reads the kind of answer and picks the Redwood component that fits.</span></li>
+      <li><b>Content management</b><span>The finding comes first, exact values stay available, and a next step follows.</span></li>
+      <li><b>Governance</b><span>Every result passes lint, brand token and accessibility checks.</span></li>
+      <li><b>Artifact skills</b><span>Charts and PowerPoint decks follow the same rules as on-screen answers.</span></li>
+      <li><b>Visual style guide</b><span>It sets color, type, spacing and layout for generated artifacts.</span></li>
+      <li><b>UI evaluator</b><span>A browser extension that measures live screens against the style guide in real time.</span></li>
     </ul>
-    <p class="fc-team"><b>Partners.</b> Engineering built the rendering pipeline and checks. The Redwood design system team owns the components.</p>
   </section>
 
   <section class="shell fc-beat" aria-labelledby="fc-i">
-    <div class="fc-head"><p class="kind">Impact</p><h2 id="fc-i">Shipped in Fusion Agentic Applications</h2></div>
-    <div class="fc-impact">
-      <div><b>HCM, ERP, CX, SCM</b><span>One structure across Oracle&rsquo;s application suites.</span></div>
-      <div><b>One shared shape</b><span>Teams build on the same finding, evidence and next step instead of inventing their own.</span></div>
+    <div class="fc-head"><p class="kind">Impact</p><h2 id="fc-i">Live demo</h2></div>
+    <figure class="fc-yt">
+      <a class="fc-yt-play" href="https://www.youtube.com/watch?v=5iR_UQucYZU" data-yt="5iR_UQucYZU" target="_blank" rel="noopener">
+        <img src="./assets/fusion-claw/demos/oracle-video-poster.webp" width="1280" height="720" loading="lazy" alt="" />
+        <span class="btn" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+        <span class="sr">Play Oracle&rsquo;s video: How Oracle Fusion Claw Handles Complex Enterprise Work</span>
+      </a>
+      <figcaption>Oracle&rsquo;s Fusion Claw video. The app in it runs on the display skills.</figcaption>
+    </figure>
+    <div class="fc-impact one">
+      <div class="big"><b>25</b><span><strong>released Agentic Apps</strong> use the shared skills across HCM, SCM, CX and ERP. Pillar teams reuse the same display rules instead of writing their own, and these apps serve hundreds of enterprise customers.</span></div>
     </div>
-    <p class="fc-learn"><small>What I learned</small>For every rule about AI output, the real decision is where it lives: the prompt, the schema or code. Rules written only in documents drift.</p>
+    <a class="fc-deck-card" href="https://www.figma.com/proto/9z3aSEa5d0ukoluwgeNzLD/The-Translation-Layer-%C2%B7-Portfolio-Review?node-id=1-5804&amp;starting-point-node-id=1%3A5804&amp;scaling=contain&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener">
+      <span class="t"><small>Figma deck</small><b>The Translation Layer</b><span>The full portfolio review, slide by slide. Password available on request.</span></span>
+      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
   </section>
   <section class="cs-more shell" aria-labelledby="cs-more-h">
     <div class="cs-more-head">
@@ -336,6 +348,47 @@
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   [].slice.call(flow.querySelectorAll('.fc-st')).forEach(function (a) { io.observe(a); });
+})();
+</script>
+<script>
+/* The YouTube player loads only after a click, from the privacy-enhanced domain. */
+(function () {
+  var l = document.querySelector('.fc-yt-play');
+  if (!l) return;
+  l.addEventListener('click', function (e) {
+    e.preventDefault();
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + l.dataset.yt + '?autoplay=1&rel=0';
+    f.title = 'How Oracle Fusion Claw Handles Complex Enterprise Work';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    l.replaceWith(f);
+  });
+})();
+</script>
+<script>
+/* The merge diagram draws itself once it scrolls into view. */
+(function () {
+  var m = document.querySelector('.fc-merge');
+  if (!m || matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js-merge');
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { m.classList.add('in'); io.disconnect(); } });
+  }, { rootMargin: '0px 0px -25% 0px' });
+  io.observe(m);
+})();
+</script>
+<script>
+/* Demo videos play while on screen; with reduced motion they show controls instead. */
+(function () {
+  var vids = [].slice.call(document.querySelectorAll('.fc-vid video'));
+  if (!vids.length) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) { vids.forEach(function (v) { v.controls = true; v.preload = 'metadata'; }); return; }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { var v = e.target; if (e.isIntersecting) { v.play().catch(function () { v.controls = true; }); } else { v.pause(); } });
+  }, { threshold: 0.4 });
+  vids.forEach(function (v) { io.observe(v); });
 })();
 </script>
 <script src="./theme.js?v=72"></script>
